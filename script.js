@@ -102,7 +102,6 @@ const heroStats = document.querySelector('.hero-stats');
 if (heroStats) statsObserver.observe(heroStats);
 
 // ─── LEAD FORM ───
-// Replace this URL after deploying the backend to Render.com
 const API_URL = 'https://kt-industries-backend.onrender.com/api/leads';
 
 const leadForm = document.getElementById('leadForm');
